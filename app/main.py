@@ -9,8 +9,8 @@ from fastapi import FastAPI, HTTPException, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
 from starlette.responses import JSONResponse, StreamingResponse
 
-from .docker_service import DockerService
-from .models import (
+from docker_service import DockerService
+from models import (
     PullImageRequest,
     ImageInfo,
     RunContainerRequest,

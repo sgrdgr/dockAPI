@@ -4,6 +4,8 @@ A simple Python API to run and control Docker containers and optionally proxy re
 
 Built with FastAPI and the Docker SDK for Python.
 
+> Not maintaining this repo anymore.
+
 ## Features
 
 - Pull Docker images
